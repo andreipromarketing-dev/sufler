@@ -28,7 +28,9 @@
 - PyInstaller 6.22.3, сборка onedir `dist\Sufler\Sufler.exe` (всего 118,6 МБ), реальный запуск проверен.
 - При первом запуске exe найден и исправлен баг `_paint_progress` до `_render_all` (`AttributeError: _painted_until`), добавлен регрессионный тест.
 - **29 pytest-тестов, `py_compile` — 0.**
-- Репозиторий `https://github.com/andreipromarketing-dev/sufler` создан, код запушен, релиз `v1.0.0` с портативным архивом опубликован.
+- Репозиторий `https://github.com/andreipromarketing-dev/sufler` создан (аккаунт `andreipromarketing-dev`, НЕ `Concreator`). Пуш: `a02a8eb` (28 файлов) + `cd14247` (RELEASE_NOTES.md), ветка `main`.
+- Релиз **`v1.0.0`** опубликован: https://github.com/andreipromarketing-dev/sufler/releases/tag/v1.0.0 — ассет `Sufler-portable-v1.0.0.zip` (58,3 МБ, 1123 файла), подробные заметки о проделанной работе в теле релиза и в `RELEASE_NOTES.md`.
+- Добавлены `.gitignore`, `README.md`, `LICENSE` (MIT), `CONTINUITY.md` с явным указанием GitHub-репозитория. Модель ASR и `dist/` в git не коммитятся.
 
 ### Now:
 - Активных задач нет. Проект готов к использованию и дальнейшим правкам.
