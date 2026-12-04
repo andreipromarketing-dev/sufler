@@ -1,0 +1,27 @@
+# Портативная сборка — publishes в GitHub Releases, не в репозиторий
+dist/
+build/
+*.spec
+
+# Модель ASR (~28 МБ) скачивается download_model.py
+model/*.onnx
+model/tokens.txt
+
+# Локальные страховочные копии
+_backup-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Логи и файлы рантайма
+error.log
+voice.log
+run.log
+sufler.pid
+test_voice.wav
+
+# Windows
+Thumbs.db
+Desktop.ini
